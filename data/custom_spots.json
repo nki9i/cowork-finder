@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Butler Library",
+    "address": "116th St & Broadway, New York, NY",
+    "lat": 40.8064,
+    "lon": -73.9625,
+    "wifi": "fast",
+    "outlets": true,
+    "noise": "quiet",
+    "hours": "8am-midnight",
+    "cost": "free",
+    "notes": "Columbia ID required after hours"
+  },
+  {
+    "name": "New York Public Library - Main Branch",
+    "address": "476 5th Ave, New York, NY",
+    "lat": 40.7532,
+    "lon": -73.9822,
+    "wifi": "fast",
+    "outlets": true,
+    "noise": "quiet",
+    "hours": "10am-8pm",
+    "cost": "free",
+    "notes": "Bring headphones"
+  },
+  {
+    "name": "WeWork Bryant Park",
+    "address": "1065 6th Ave, New York, NY",
+    "lat": 40.7549,
+    "lon": -73.9840,
+    "wifi": "fast",
+    "outlets": true,
+    "noise": "moderate",
+    "hours": "24/7",
+    "cost": "paid",
+    "notes": "Day passes available"
+  }
+]
